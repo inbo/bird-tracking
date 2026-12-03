@@ -42,7 +42,7 @@ Note: before we adopted the workflow to publish on Movebank and Zenodo, two data
 
 Title | Started | Ended | GBIF | OBIS
 --- | --- | --- | --- | ---
-CR-Birding - Large gulls, blue ring with 4 letters (third=A E or O) | 1999 | active | [DOI](https://doi.org/10.15468/6zdvsv) |  
+CR-Birding - Large gulls, blue ring with 4 letters (third=A E or O) | 1999 | active | [DOI](https://doi.org/10.15468/6zdvsv) | [GBIF](https://www.gbif.org/dataset/cfc4cc99-1c4f-42df-89c5-41b632d3fb63) | [OBIS](https://obis.org/dataset/449e6b42-46de-465e-89c5-b3d8e4e49b8e)
 
 ## Scripts
 
